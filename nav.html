@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my page</title>
+
+        <style>
+            .parent {
+                height: 100px;
+                padding-left: 50px;
+                padding-right: 50px;
+                background-color: dodgerblue;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .image {
+                width: 80px;
+            }
+
+            .anchor:hover{
+                color: red;
+            }
+                
+        </style>
+
+    </head>
+
+    <body>
+        <div class="parent">
+
+            <div>
+                <img class="image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAllBMVEX6RgD////6QQD6OwD6NwD6MwD6LQD6KAD//Pv+5N7/8/D+3tj/9/T/+vj///3+6OP/7ej+2M79vK/9yb77cFD9uKv9xLr+1Mz6RB79wLP7dl7+zsX8pJT6TCP7iXP8qpn9sqX7YEX7bVT7Z0r8mIf7XDn6VDP7ZkL6PQ/6TRn7gG77eFn6Vyz8q6D8lH78g2j6STf8jX6C68c4AAAGdElEQVR4nO2b6ZaqOhCFNaMMCopiyyQKOCDq9f1f7iY4IqAoDX3XXfl+nMleskkqqV2VnE5HIBAIBAKBQCAQCAQCwf8O8NcCCgDr/6AqMv0PisKagwo/gIwNh/3etm6sqVH+mZBsY2em6Gpf1Yej0IK4VV1E6ipPIwHgZmfrve4dVZpvUYuy6LTbVbbw4V9g5MjdHL3ZCrcmCvvsidryPg4gGqr9Xl5VVw5bm0O4S584WZPraAFCk3hv9/OyTLctVT/np6vGzgXoEl0AIrDylNx46Zl5bhA4uz3SdGIXUUow4vsBojs7p6pgpTYiynqYqJ4qS/ZkfvCOu3EQRP8cnidRbyktkdx43FC13Do02plAsFJLVRXgtLMzQO8TUb2knQnEzieqzJZWINp/MlSLlnYrnFtmL5iQdkR10FirLEpuLQlC5OgVRQ2OjUUVQISeIedsjBf7QTVV+2JbWFsRdi3H0LmInmaElssNAJPpDasMl9FEpAOa+NJjtu1Jk4TyOUFwcRrldenDme/PJ8PLLjvcNqDpOCx4/WEMeAADiCmJPGdiGoZhzvzwmEA2xRgjjCntHKZMmLZqQNQuNIoyixJeootbF6aCwX7NeGVmbpZGV29AFHsmoWu/IHp6k9ISAWJCCWEfAro2mxCVCsOrouTSl5yE2ylw5voSGHj+VFGm7EPYAQ3EOXsEZu+MEUmmhYtLtp1TvAyCZRykP08CR7qHnvf7Th1A6O5YFJuT+ZENiVGoio+YLKvyPOFRFJkZUzWwo9/dpiCy/PtLd1XTKx6rFDthq5GsZ/lPwl+sAQG0lOe8W1DhXQTHbNnBTVEJyO3nb6lCi3Lfm8PcsjnCS6XkYyn5nfSHvOrupM8nCCCnqCY9oy1+QxWeVx8macGiCSVF+75uXiyOvKxvYNAHjnfCS04UF6VmZQXdi1bZqjtWH9QG8onyrbX4JY6oA+PLpMpBva0BuFXjaWDzYYI/JRtYiDv4dHVdej2zTszz1/R1XX9Z5Okx369RVLbq9CMN7r5Zq5NwQCB3B5p5XLk/DHfsGPnKlyM7m9RUWeWqe+rjihzWEAXD7vAE7r0eRGEQ5ryc7rh8QUE6qeiKGSb9XtTcw6kiwJuq4PKnTXIwJF1lCgaqLk2CtN8KsCW913KnpItbBZBKwnh8OnnjLTNGqTTmyWFkxadTbEWIcK3MJ38wTJxevcoGdPxrOEizg7VwMWZDwzxTap64ROzGpa6hlEGt1gLIZj5ZMfzDGNEb64P50cRdseuI2h7n04I1J2vKdKpoH3WDsszr5BtmOIP5ZxFTje9XYArAm6IsWxOvXqyzmo6+8JoPKB8MaZ3eHgK8Uu9Weto8F/OqZJuTkT0sCMvv7QIkB6myy9s/ewQpXLqsMsV4E3jPPaP+1+0q5JW68RyD/SIr31jTmykHkGb3/K8bQwCNKkvqdg80kxblGGUfC38eK5zRt5rcatGdolvZtWDA/FPJfXqH324I+ANNw4Saj3/3C6up9OyLo3x7hnT7hveoIcnO9KhkuaNz0rK/LUtBXF4pPTGLSHZUpbKqE2ztvjy1vi5KScW+b3+2ptTK/HDR8fLta1kS/zoXw2MVRT3diSDeOtm9oIaFeyPqfbaT7f2O9w+f90WtKU1geXMlA1XWJSVFk1hdo2uSMh05x/UKIITco/ScgbzGBuq6pUj+KeggTBiU8KYZg/BjUMjz9HifjzzJbUhT57wTDqbjn0tL9bFWY14YoW209LWitNhQD5+L4nPCSvHrtrwdu4ikZw2EoO3Y24+KEj+n19zVHMjnAdwzhav0VBZbDFlV+70XRkav6SjLARG/oPHwyigsl5GluRM0aHXl7LZLqnqY5s6q2Nb59OXoUFFU0FxIebPnlLqp5hnk5k5lwTrnLS63W97RxKnQTVX+n2glGyolzYkq0plUOWlsWVQHLiuIauT87BWkghdV27p+cKNKdbNsWxRA79s+9VoEX6lalTWAbxiN5b5SoPsu3cht3R55AKze+eT254+p+nmjqq07SVlV6M3O0FxKfgU6vQws+w+iioGTl6elfxFVHd5uOr5IhPrqjy6rQ/Di4tS0zbvVWVnuQSrrgZh/d68fkXhS0gYJGyv+3gPhz2I+1OWHEevLmumtGquSqwEw7QReOPdHs9nEd05xhEnr/7uhCH4geKWJyz8CgUAgEAgEAoFAIBAIBAJBe/wLpiRk6XqKVqYAAAAASUVORK5CYII="alt="logo">
+            </div>
+
+            <div> 
+                <a class="anchor" href="" style="color: azure; font-size: 25px; text-decoration: none; margin-left: 50px;">More</a>
+
+                  <a class="anchor" href="" style="color: azure; font-size: 25px; text-decoration: none; margin-left: 50px;">Home</a>
+
+                 <a class="anchor" href="" style="color: azure; font-size: 25px; text-decoration: none; margin-left: 50px;">About us</a>
+
+            </div>
+        </div>
+    </body>
+</html>
